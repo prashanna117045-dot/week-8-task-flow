@@ -1,0 +1,18 @@
+main { max-width: 900px; margin: auto; padding: 24px 16px; }
+.narrow { max-width: 380px; }
+header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; }
+form { display: grid; gap: 12px; background: #fff; padding: 16px; border: 1px solid #c9d3df; }
+input, textarea { display: block; width: 100%; padding: 8px; font: inherit; border: 1px solid #8a9bb0; }
+button { padding: 8px 14px; font: inherit; cursor: pointer; border: 1px solid #1d4e89; background: #1d4e89; color: #fff; }
+button.plain { background: #fff; color: #1d4e89; }
+button:disabled { opacity: .5; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 12px; margin-top: 20px; }
+.task { background: #fff; padding: 14px; border-top: 5px solid #d08a00; overflow-wrap: anywhere; }
+.task.done { border-color: #23804a; }
+.task.done h2 { text-decoration: line-through; }
+.task h2 { font-size: 1.05rem; margin: 0; }
+.task button { margin: 0 6px 6px 0; }
+.skeleton { height: 160px; background: #d5dde7; animation: pulse 1s infinite alternate; }
+@keyframes pulse { to { opacity: .4; } }
+@media (prefers-reduced-motion: reduce) { .skeleton { animation: none; } }
+.notice { padding: 12px; background: #a12622; color: #fff; }
